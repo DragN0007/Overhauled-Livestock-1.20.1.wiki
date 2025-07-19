@@ -32,6 +32,8 @@ O-Cows come in multiple different breeds. These include:
 
 *Mini Cows and Oxen can only be specifically bred rather than being able to spawn naturally.
 
+Angus, Brahman, Watusi and Hereford cattle are meat cows, which means they generally drop more meat and are bigger. Holstein and Jersey, on the other hand, are dairy cattle, so they can give milk much faster than other cows.
+
 ## Oxen 
 
 Oxen are larger breeds of cattle that can only be _male_. Oxen can carry chests and be saddled and ridden. They're are much bigger than other cattle breeds, so they're hard to miss!
