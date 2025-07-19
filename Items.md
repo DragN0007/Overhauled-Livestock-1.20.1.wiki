@@ -27,3 +27,19 @@ Spindles are used in the new Wool Processing mechanic. They weave Staples of Woo
 ## Gender Test Strips
 
 Gender Test Strips are cheap, reusable strips that can be used on animals to test what gender they are.
+
+## Blankets
+
+Blankets can be placed in the decor slot of an O-Equine. They are simply cosmetic and offer no protection. Medieval, Modern, Racer and Western blankets are their own items, but normal vanilla carpets can be used too.
+
+## Caparisons (ME Compat Only)
+
+Caparisons come with Medieval Embroidery compatibility. They can be placed in the decor slot of an O-Horse and can be worn alongside armor. They are simply cosmetic and offer no protection.
+
+## Rump Straps (ME Compat Only)
+
+Rump Straps come with Medieval Embroidery compatibility. They can be placed in the decor OR armor slot of an O-Horse, so they can be worn alongside armor or blankets. They are simply cosmetic and offer no protection.
+
+## Scissors
+
+Mane Scissors and Tail Scissors are used to cut the manes and tails of O-Horses. Cutting your horse's hair offers no extra advantage other than looking pretty.
