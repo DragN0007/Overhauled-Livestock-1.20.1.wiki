@@ -10,7 +10,7 @@ You can also craft Wool Dye as a more efficient alternative to normal dye.
 
 O-Undead Horses replace both Skeleton and Zombie horses. Occasionally, upon death, your O-Horse may turn undead. You can either let it rot, cure it with a **Heart of the Sea**, or keep it in whatever stage it's currently in with **Coal**.
 
-## Equine Sprint Bar (CFG)
+## Equine Sprint Bar (CFG) (CCFG)
 
 Equines, such as Horses, Mules, and Donkeys have Sprint Modifiers. A horse's breed determines how long it can run at full speed. You can see how much sprint your horse has left via the Sprint HUD to the right of your hotbar.
 
