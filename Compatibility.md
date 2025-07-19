@@ -1,11 +1,25 @@
-## Livestock Overhaul Compatibility
+## Complete Compatibilities
+
+-LO has built-in cow and sheep herding compatibility with some other mods that add horses, along with the usual LO and vanilla horses.
+
+-Peach Mooblooms spawn in Savannahs if That's Just Peachy is installed.
+
+-The American Draft horse becomes available if Deadly Dinos is installed.
+
+-Riot Horse Armor becomes available if Deadly Dinos is installed.
+
+-Caparisons and Rump Straps become available if Medieval Embroidery is installed.
+
+-Obsidian Horse Armor becomes available if Medieval Embroidery is installed.
+
+-O-Equines can wear TerraFirmaCraft Horse Armor.
+
+## Partial Compatibilities
 
 LO should be compatible with most cooking mods, as long as they’ve set up their tags correctly.
 It’s especially compatible with Fortuitous Feasts, as it’s naturally made to do so.
 
 It should also be compatible with any biome-changing mods, since O-Animals simply replace any existing vanilla counterpart that has already spawned.
-
--LO has built-in cow and sheep herding compatibility with some other mods that add horses, along with the usual LO and vanilla horses.
 
 -LO *is* compatible with Genetic Animals, as long as you change their config so that their animals spawn separately instead of replacing vanilla animals.
 
