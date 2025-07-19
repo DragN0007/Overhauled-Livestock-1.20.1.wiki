@@ -8,7 +8,7 @@ You can also craft Wool Dye as a more efficient alternative to normal dye.
 
 ## Undead Horses
 
-O-Undead Horses replace both Skeleton and Zombie horses. Occasionally, upon death, your O-Horse may turn undead. You can either let it rot, cure it with a Heart of the Sea, or keep it in whatever stage it's currently in with Coal.
+O-Undead Horses replace both Skeleton and Zombie horses. Occasionally, upon death, your O-Horse may turn undead. You can either let it rot, cure it with a **Heart of the Sea**, or keep it in whatever stage it's currently in with **Coal**.
 
 ## Equine Sprint Bar
 
