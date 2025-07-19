@@ -6,15 +6,15 @@ In order to get Wool Blocks, you must process the Staples of Wool with a Spindle
 
 You can also craft Wool Dye as a more efficient alternative to normal dye.
 
-## Undead Horses
+## Undead Horses (CFG)
 
 O-Undead Horses replace both Skeleton and Zombie horses. Occasionally, upon death, your O-Horse may turn undead. You can either let it rot, cure it with a **Heart of the Sea**, or keep it in whatever stage it's currently in with **Coal**.
 
-## Equine Sprint Bar
+## Equine Sprint Bar (CFG)
 
 Equines, such as Horses, Mules, and Donkeys have Sprint Modifiers. A horse's breed determines how long it can run at full speed. You can see how much sprint your horse has left via the Sprint HUD to the right of your hotbar.
 
-## Herding
+## Herding (CFG)
 
 Lots of O-Animals herd together naturally. They'll follow a 'leader' around in order to stay safe. This also means you can easily corral a group of cows, for example, without having to use a billion leads.
 
