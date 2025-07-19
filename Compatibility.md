@@ -17,9 +17,9 @@ If you have any compat suggestions, you can suggest them in the Discord :)
 
 ## Known Incompatibilities
 
--ANY Forge -> Fabric connector (such as Synitra)
+These incompatibilities are mainly just weird ingame bugs rather than outright crashing/ being unplayable, but do be warned.
 
--CarryOn
+-ANY Forge -> Fabric connector (such as Synitra)
 
 -Respawning Animals
 
@@ -28,3 +28,5 @@ If you have any compat suggestions, you can suggest them in the Discord :)
 -Just Enough Breeding
 
 -Domestication Innovation (LO Pets)
+
+-Essential
