@@ -7,16 +7,27 @@ The milking cooldown on normal O-Cows is 40 minutes(CFG), whilst dairy breed coo
 If desired, you can place a **Bell** on your cow(s) to keep up with it.
 
 O-Cows come in multiple different breeds. This includes: 
+
 -(0) Angus 
+
 -(1) Longhorn 
+
 -(2) Brahman 
+
 -(3) Mini 
+
 -(4) Watusi 
+
 -(5) Corriente 
+
 -(6) Holstein 
+
 -(7) Jersey 
+
 -(8) Hereford 
+
 -(9) Highland 
+
 -(10) Ox
 
 *Mini Cows and Oxen can only be specifically bred rather than being able to spawn naturally.
