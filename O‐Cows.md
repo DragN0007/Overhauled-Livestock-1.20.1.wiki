@@ -6,7 +6,7 @@ The milking cooldown on normal O-Cows is 40 minutes(CFG), whilst dairy breed coo
 
 If desired, you can place a **Bell** on your cow(s) to keep up with it.
 
-O-Cows come in multiple different breeds. This includes: 
+O-Cows come in multiple different breeds. These include: 
 
 -(0) Angus 
 
