@@ -1,7 +1,9 @@
 ## Animal Cheat Commands | Summoning
 
 To spawn in an animal with a specific base color, use Variant.
+
 To spawn in an animal with a specific pattern, use Overlay.
+
 To spawn in an animal with a specific breed, use Breed.
 
 You can also spawn male or female. On older versions of the mod, this doesn’t work on all animals. However, as of 1.20.1-2.1, it should work on everything that has a gender.
