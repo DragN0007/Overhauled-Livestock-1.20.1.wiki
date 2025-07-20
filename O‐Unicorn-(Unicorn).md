@@ -6,6 +6,8 @@ Unicorns work much like O-Horses. They can be saddled, ridden, and use cosmetic 
 
 _Unicorns come in three different species corresponding to the three dimensions. Whilst Unicorns can come in all colors and patterns that an O-Horse can, they generally come in colors corresponding to their dimension._
 
+-(0) Overworld
 
+-(1) Nether
 
--() 
+-(2) End
