@@ -16,7 +16,7 @@ Dried Meat doesn't have to be cooked, making it a great source of food for those
 
 Cheese can be made by crafting Raw Cheese and placing it down to age. The aging process generally takes a few days (affected by RandomTickSpeed).
 
-## Undead Horses
+## Undead Horses (CFG)
 
 O-Undead Horses replace both Skeleton and Zombie horses. Occasionally, upon death, your O-Horse may turn undead. You can either let it rot, cure it with a **Heart of the Sea**, or keep it in whatever stage it's currently in with **Coal**.
 
