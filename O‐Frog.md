@@ -1,6 +1,6 @@
 ## Frogs
 
-O-Frogs act quite a bit like their vanilla counterparts. However, they’re now modeled after tree frogs instead, and come in many different colors, patterns, and eye colors. O-Frogs drop Frog Legs which can be cooked. 
+O-Frogs act quite a bit like their vanilla counterparts. However, they’re now modeled after tree frogs instead, and come in many different colors, patterns, and eye colors. O-Frogs drop Frog Legs which can be cooked, and Froglights.
 
 Any frog can be bred with any other frog; they don’t have genders. 
 
