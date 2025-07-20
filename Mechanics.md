@@ -6,7 +6,17 @@ In order to get Wool Blocks, you must process the Staples of Wool with a Spindle
 
 You can also craft Wool Dye as a more efficient alternative to normal dye.
 
-## Undead Horses (CFG)
+## Jerky Drying
+
+Meat can be dried into Jerky by crafting Meat Strips and hanging them up on a wall or other surface to dry. The drying process generally takes a few days (affected by RandomTickSpeed).
+
+Dried Meat doesn't have to be cooked, making it a great source of food for those who may be low on coal - as long as you don't mind waiting a couple days.
+
+## Cheese Aging
+
+Cheese can be made by crafting Raw Cheese and placing it down to age. The aging process generally takes a few days (affected by RandomTickSpeed).
+
+## Undead Horses
 
 O-Undead Horses replace both Skeleton and Zombie horses. Occasionally, upon death, your O-Horse may turn undead. You can either let it rot, cure it with a **Heart of the Sea**, or keep it in whatever stage it's currently in with **Coal**.
 
