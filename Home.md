@@ -12,6 +12,6 @@ Discord: https://discord.gg/2WznNTtVac
 
 **(CFG):** A feature or mechanic marked with (CFG) is configurable in the _livestock-overhaul-common.toml_.
 
-**(CCFG):** A feature or mechanic marked with (CFG) is configurable in the _livestock-overhaul-client.toml_.
+**(CCFG):** A feature or mechanic marked with (CCFG) is configurable in the _livestock-overhaul-client.toml_.
 
 **(#):** Numbers in parenthesis next to animal-related visualities are their in-code integer numbers. You can use these to summon specific animals if desired.
