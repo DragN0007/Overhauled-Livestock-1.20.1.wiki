@@ -2,7 +2,7 @@
 
 _Clientside configurations only apply on the player's end rather than the entire world/ server. They're mainly for changing visual effects._
 
-### Mount GUI Extras
+# Mount GUI Extras
 
 Should coats, markings, speed, jump strength and health show up on certain O-Mount GUIs?
 
