@@ -14,6 +14,6 @@ Male: 1
 
 /summon dragnlivestock:o_horse ~ ~ ~ {Breed:0, Variant:0, Overlay:0}
 
-**A Splashed, Chocolate Roan Male Kladruber**
+**A Male Kladruber With Color & Markings**
 
 /summon dragnlivestock:o_horse ~ ~ ~ {Gender: 1, Breed:2, Variant:9, Overlay:26}
