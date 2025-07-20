@@ -6,6 +6,8 @@ Here, you'll find different things about Livestock Overhaul, like information on
 
 Discord: https://discord.gg/2WznNTtVac
 
+<img width="925" height="520" alt="LO_2 8_render" src="https://github.com/user-attachments/assets/35ac3eff-57fb-4d70-8fc9-1e435205c039" />
+
 # Wiki Legend
 
 **(CFG):** A feature or mechanic marked with (CFG) is configurable in the _livestock-overhaul-common.toml_.
