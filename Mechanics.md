@@ -20,6 +20,8 @@ Cheese can be made by crafting Raw Cheese and placing it down to age. The aging 
 
 O-Undead Horses replace both Skeleton and Zombie horses. Occasionally, upon death, your O-Horse may turn undead. You can either let it rot, cure it with a **Heart of the Sea**, or keep it in whatever stage it's currently in with **Coal**.
 
+Undead Horses come in multiple different stages and types. As each stage progresses, you have a chance to change your O-Horse's undead type by either taking it to the Nether, a cold biome, a desert, or keeping it in water.
+
 ## Equine Sprint Bar (CFG) (CCFG)
 
 Equines, such as Horses, Mules, and Donkeys have Sprint Modifiers. A horse's breed determines how long it can run at full speed. You can see how much sprint your horse has left via the Sprint HUD to the right of your hotbar.
