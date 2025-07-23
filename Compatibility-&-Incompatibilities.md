@@ -37,6 +37,8 @@ _These incompatibilities are mainly just weird ingame bugs rather than outright 
 
 -Respawning Animals
 
+-Deeper and Darker
+
 -Improved Mobs
 
 -Just Enough Breeding
