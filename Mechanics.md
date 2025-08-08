@@ -31,3 +31,11 @@ Equines, such as Horses, Mules, and Donkeys have Sprint Modifiers. A horse's bre
 Lots of O-Animals herd together naturally. They'll follow a 'leader' around in order to stay safe. This also means you can easily corral a group of cows, for example, without having to use a billion leads.
 
 O-Horses can herd other animals while being ridden. These animals include Cows, Sheep, and Wild O-Horses. These animals will naturally run from your horse, so you can corral them into your pens.
+
+## Mount Locking
+
+You can lock your mount with a Mount Key. This prevents other players from riding it or accessing it’s inventory.
+
+## Mustang Branding
+
+You can brand an untamed horse (or any horse if you’re in Creative) with Packed Ice. The brand will show up on the neck, and *cannot be removed*.
