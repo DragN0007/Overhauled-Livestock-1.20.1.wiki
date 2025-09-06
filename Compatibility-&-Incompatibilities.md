@@ -27,6 +27,8 @@ It should also be compatible with any biome-changing mods, since O-Animals simpl
 
 -Compatible with TerraFirmaCraft (active development)
 
+-Incompatible with Easy NPCs *unless* the Serializer Debug mod is installed
+
 If you have any compat suggestions, you can suggest them in the Discord :)
 
 ## Known Incompatibilities
