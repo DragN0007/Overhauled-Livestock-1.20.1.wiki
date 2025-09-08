@@ -48,3 +48,5 @@ _These incompatibilities are mainly just weird ingame bugs rather than outright 
 -Domestication Innovation (LO Pets)
 
 -Essential
+
+-Vinimus (Breaks horse armor smithing recipe)
