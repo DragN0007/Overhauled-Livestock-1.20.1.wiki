@@ -33,11 +33,13 @@ If you have any compat suggestions, you can suggest them in the Discord :)
 
 ## Known Incompatibilities
 
-_These incompatibilities are mainly just weird ingame bugs rather than outright crashing/ being unplayable, but do be warned of them since I can't help if something goes wrong and you have one of these installed._
+_A lot of these incompatibilities are mainly just weird ingame bugs rather than outright crashing/ being unplayable, but do be warned of them since I can't help if something goes wrong and you have one of these installed._
 
 -ANY Forge -> Fabric connector (such as Synitra)
 
 -Respawning Animals
+
+-Malum (Crashes!)
 
 -Deeper and Darker (Crashes!)
 
