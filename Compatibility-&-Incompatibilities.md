@@ -54,3 +54,5 @@ _A lot of these incompatibilities are mainly just weird ingame bugs rather than 
 -Vinimus (Breaks horse armor smithing recipe)
 
 -CarryOn (this one is super iffy, just be careful if you use it)
+
+-Iris x Geckolib Compat (this mod is faux anyway)
