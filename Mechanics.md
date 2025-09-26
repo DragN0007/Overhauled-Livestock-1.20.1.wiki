@@ -22,6 +22,12 @@ O-Undead Horses replace both Skeleton and Zombie horses. Occasionally, upon deat
 
 Undead Horses come in multiple different stages and types. As each stage progresses, you have a chance to change your O-Horse's undead type by either taking it to the Nether, a cold biome, a desert, or keeping it in water.
 
+## Horse Training (CFG)
+
+O-Horses can be trained by riding them, saddled, over a certain period of time. Training a horse will level up its core stats slightly, and each stat has a maximum limit.
+
+Only the owner of a horse can train it.
+
 ## Equine Sprint Bar (CFG) (CCFG)
 
 Equines, such as Horses, Mules, and Donkeys have Sprint Modifiers. A horse's breed determines how long it can run at full speed. You can see how much sprint your horse has left via the Sprint HUD to the right of your hotbar.
