@@ -56,3 +56,5 @@ Draft horses can wear Heavy Armors without being slowed down. Other breeds, howe
 -(13) Akhal Teke
 
 -(14) American Soldier (DDD Compat Only)
+
+-(15) Welsh Pony
