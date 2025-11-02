@@ -51,7 +51,7 @@ _A lot of these incompatibilities are mainly just weird ingame bugs rather than 
 
 -Essential
 
--Vinimus (Breaks horse armor smithing recipe)
+-VMinus (Breaks horse armor smithing recipe)
 
 -CarryOn (this one is super iffy, just be careful if you use it)
 
