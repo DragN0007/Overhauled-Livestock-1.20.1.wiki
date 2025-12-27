@@ -37,6 +37,8 @@ _A lot of these incompatibilities are mainly just weird ingame bugs rather than 
 
 -ANY Forge -> Fabric connector (such as Synitra) (Can crash)
 
+-Horse Statistics (LO already has stats in horse GUIs anyhow)
+
 -Respawning Animals
 
 -Malum (Crashes!)
