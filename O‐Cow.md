@@ -38,4 +38,4 @@ Angus, Brahman, Watusi and Hereford cattle are meat cows, which means they gener
 
 Oxen are larger breeds of cattle that can only be _male_. Oxen can carry chests and be saddled and ridden. They're are much bigger than other cattle breeds, so they're hard to miss!
 
-You can tame Oxen by feeding them wheat & riding them until they stop bucking you off.
+You can tame Oxen by feeding them wheat.
