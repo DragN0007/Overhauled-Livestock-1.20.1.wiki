@@ -3,6 +3,7 @@ If you’re running on a lower-end PC that cannot run LO’s complex models very
 
 In the client config for LO, you can turn on the ‘Performance Models’ config. This config switches all LO animal models to vanilla-like ones, therefor reducing the amount of cubes being rendered per animal.
 
+### Changes
 It also does the following:
 - Disables the marking and cosmetic rendering layers so that less render layers are running.
 
